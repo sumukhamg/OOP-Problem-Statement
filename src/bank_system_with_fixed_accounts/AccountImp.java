@@ -1,15 +1,17 @@
-package BankSystemWithFixedAccounts;
+package bank_system_with_fixed_accounts;
 
-public class Account {
+public class AccountImp implements Account {
     private int balance = 0;
-    String ownerName;
+    public String ownerName;
     private long acNo;
-    static int totalAccounts = 0;
 
-    Account(String ownerName, long acNo) {
-        this.ownerName = ownerName;
+    AccountImp(String ownerName, long acNo) {
+        this(ownerName);
         this.acNo = acNo;
-        totalAccounts++;
+    }
+
+    AccountImp(String ownerName) {
+        this.ownerName = ownerName;
     }
 
     public int getBalance() {
@@ -59,7 +61,7 @@ public class Account {
             return;
         }
         this.balance -= amount;
-        toAc.balance += amount;
+        ((AccountImp) toAc).balance += amount;
         System.out.println("Transfer successfull");
         System.out.println("Available balance: " + balance);
 

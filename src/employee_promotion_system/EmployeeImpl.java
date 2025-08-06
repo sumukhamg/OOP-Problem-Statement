@@ -1,13 +1,13 @@
-package EmployeePromotionSystem;
+package employee_promotion_system;
 
-class Employee {
+class EmployeeImpl {
     private int id;
     private String name;
     private String designation;
     private double salary;
     private Promotions level;
 
-    public Employee(int id, String name, String designation, double salary, Promotions level) {
+    public EmployeeImpl(int id, String name, String designation, double salary, Promotions level) {
         this.id = id;
         this.name = name;
         this.designation = designation;

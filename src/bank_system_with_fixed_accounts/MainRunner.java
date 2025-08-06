@@ -1,4 +1,4 @@
-package BankSystemWithFixedAccounts;
+package bank_system_with_fixed_accounts;
 
 import java.util.Scanner;
 
@@ -7,14 +7,14 @@ public class MainRunner {
         Scanner sc = new Scanner(System.in);
         int choice, accountselected;
 
-        Account ac1 = new Account("Sumukha MG", 111111111);
-        Account ac2 = new Account("Sudeep", 77777777);
-        Account ac3 = new Account("Suraj", 66666666);
-        Account ac4 = new Account("Sumanth", 44444444);
-        Account ac5 = new Account("Suhas", 33333333);
-        Account ac6 = new Account("Suresh", 22222222);
+        AccountImp ac1 = new AccountImp("Sumukha MG", 111111111);
+        AccountImp ac2 = new AccountImp("Sudeep", 77777777);
+        AccountImp ac3 = new AccountImp("Suraj", 66666666);
+        AccountImp ac4 = new AccountImp("Sumanth", 44444444);
+        AccountImp ac5 = new AccountImp("Suhas", 33333333);
+        AccountImp ac6 = new AccountImp("Suresh", 22222222);
 
-        Account[] accounts = { ac1, ac2, ac3, ac4, ac5, ac6 };
+        AccountImp[] accounts = { ac1, ac2, ac3, ac4, ac5, ac6 };
 
         System.out.println("Total Accounts created: ");
         for (int i = 0; i < accounts.length; i++) {

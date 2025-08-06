@@ -1,4 +1,4 @@
-package EmployeePromotionSystem;
+package employee_promotion_system;
 
 public enum Promotions {
     JUNIOR, MID, SENIOR, LEAD;

@@ -1,11 +1,9 @@
-package MiniATM.java;
+package mini_atm.java;
 
-import java.util.Scanner;
-
-public class ATM {
+public class ATM implements ATMImpl {
 
     private int balance = 0;
-    String ownerName;
+    public String ownerName;
     private int pin;
 
     ATM(String ownerName, int pin) {

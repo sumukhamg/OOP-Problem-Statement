@@ -1,4 +1,4 @@
-package EmployeePromotionSystem;
+package employee_promotion_system;
 
 import java.util.Scanner;
 
@@ -6,18 +6,18 @@ public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        Employee e1 = new Employee(111, "Sumukha", "Developer", 25000, Promotions.JUNIOR);
-        Employee e2 = new Employee(222, "Sachin", "Tester", 20000, Promotions.MID);
-        Employee e3 = new Employee(333, "Sumanth", "Tester", 40000, Promotions.SENIOR);
-        Employee e4 = new Employee(444, "Suhaas", "Developer", 22000, Promotions.LEAD);
-        Employee e5 = new Employee(555, "Yash", "HR", 25000, Promotions.MID);
-        Employee[] employees = new Employee[5];
+        EmployeeImpl employ1 = new EmployeeImpl(111, "Sumukha", "Developer", 25000, Promotions.JUNIOR);
+        EmployeeImpl employ2 = new EmployeeImpl(222, "Sachin", "Tester", 20000, Promotions.MID);
+        EmployeeImpl employ3 = new EmployeeImpl(333, "Sumanth", "Tester", 40000, Promotions.SENIOR);
+        EmployeeImpl employ4 = new EmployeeImpl(444, "Suhaas", "Developer", 22000, Promotions.LEAD);
+        EmployeeImpl employ5 = new EmployeeImpl(555, "Yash", "HR", 25000, Promotions.MID);
+        EmployeeImpl[] employees = new EmployeeImpl[5];
 
-        employees[0] = e1;
-        employees[1] = e2;
-        employees[2] = e3;
-        employees[3] = e4;
-        employees[4] = e5;
+        employees[0] = employ1;
+        employees[1] = employ2;
+        employees[2] = employ3;
+        employees[3] = employ4;
+        employees[4] = employ5;
 
         System.out.println("--- All Employees ---");
         for (int i = 0; i < 5; i++) {

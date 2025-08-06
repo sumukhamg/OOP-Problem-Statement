@@ -1,4 +1,4 @@
-package MiniATM.java;
+package mini_atm.java;
 
 import java.util.Scanner;
 
@@ -7,14 +7,14 @@ public class Users {
         Scanner sc = new Scanner(System.in);
         int choice, accountselected;
 
-        ATM ac1 = new ATM("Sumukha MG", 1234);
-        ATM ac2 = new ATM("Sudeep", 2345);
-        ATM ac3 = new ATM("Suraj", 3456);
-        ATM ac4 = new ATM("Sumanth", 5678);
-        ATM ac5 = new ATM("Suhas", 6789);
-        ATM ac6 = new ATM("Suresh", 7890);
+        ATM account1 = new ATM("Sumukha MG", 1234);
+        ATM account2 = new ATM("Sudeep", 2345);
+        ATM account3 = new ATM("Suraj", 3456);
+        ATM account4 = new ATM("Sumanth", 5678);
+        ATM account5 = new ATM("Suhas", 6789);
+        ATM account6 = new ATM("Suresh", 7890);
 
-        ATM[] accounts = { ac1, ac2, ac3, ac4, ac5, ac6 };
+        ATM[] accounts = { account1, account2, account3, account4, account5, account6 };
 
         System.out.println("Total Accounts created: ");
         for (int i = 0; i < accounts.length; i++) {
@@ -48,8 +48,6 @@ public class Users {
                 return;
             }
 
-            // pinValidate(accounts[accountselected - 1]);
-
             switch (choice) {
                 case 1:
                     accounts[accountselected - 1].showDetails();
@@ -77,17 +75,5 @@ public class Users {
             }
         }
 
-    }
-
-    static public void pinValidate(ATM user) {
-        Scanner sc = new Scanner(System.in);
-        System.out.println("Ennter password: ");
-        int pin = sc.nextInt();
-        int attempt = 5;
-
-        if (attempt == 0) {
-            System.out.println("Sorry cannot process further.");
-            return;
-        }
     }
 }

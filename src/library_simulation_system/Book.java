@@ -1,4 +1,4 @@
-package LibrarySimulationSystem;
+package library_simulation_system;
 
 public class Book {
 
